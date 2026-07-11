@@ -96,9 +96,11 @@ The Three-Define Framework's value is not in its implementation. It's in three d
 ## Usage
 
 ```bash
-git clone https://github.com/gumuxie-ux/role.git
-cp role/skills/* ~/.claude/skills/
+git clone https://github.com/gumuxie-ux/role.git /tmp/role
+cp -r /tmp/role/role /tmp/role/role-create ~/.claude/skills/
+rm -rf /tmp/role
 ```
+Then restart Claude Code (or `/reload-skills`). `/role` and `/role-create` will appear in your available skills.
 
 In Claude Code:
 
